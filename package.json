@@ -1,0 +1,16 @@
+{
+  "name": "anmolbackend",
+  "version": "1.0.0",
+  "description": "a backend at anmol code channel - youtbe",
+  "keywords": [
+    "javascript",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Anmol gupta",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
