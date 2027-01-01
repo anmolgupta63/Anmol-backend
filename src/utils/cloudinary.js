@@ -23,6 +23,7 @@ const uploadOnCloudinary = async (localFilePath) => {
     }
 
 }
+export {uploadOnCloudinary}
 
 // const result = cloudinary.uploader.upload("image.jpg",
 //     {},
